@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>出行打包清单</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>出行打包清单</h1>
+    <p class="sub">出门前把证件、充电和日用品勾掉，清单会留在这台手机里。</p>
+    <div class="progress">
+      <div id="count">已勾选 0 / 0</div>
+      <div class="bar"><span id="barfill"></span></div>
+    </div>
+    <div id="lists"></div>
+    <div class="actions">
+      <button type="button" id="checkall">全部勾选</button>
+      <button type="button" class="ghost" id="reset">清空重来</button>
+    </div>
+    <p class="note">这份清单只存在你的手机里，不会联网上传。时令衣物和药品请按目的地再补两样。</p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
